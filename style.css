@@ -1,0 +1,40 @@
+body{
+background-color: black;
+
+}
+.todo{
+    background-color: #AE75DA;
+    width: 500px;
+    height:fit-content;
+    padding: 50px 30px ;
+    margin: 50px auto;
+
+}
+.todo h1{
+    font-size: 3rem;
+    color:white;
+}
+.todo input{
+    display: inline-block;
+    width:70%;
+    height:30px;
+
+}
+.todo button{
+    background-color: #db6dd8;
+    border:none;
+    border-radius: 5px;
+    padding: 10px 25px;
+    color:white;
+}
+.todo #taskList{
+    color: white;
+}
+.todo #taskList li{
+    list-style:decimal;
+    margin-bottom: 15px;
+
+}
+.todo #taskList button {
+    color:white;
+}
